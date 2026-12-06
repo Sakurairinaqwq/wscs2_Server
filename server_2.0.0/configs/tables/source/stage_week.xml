@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row category="0" chapter="0" week="0" reward_id="0" mail_id="0" reward_type="0" section="" chapter_name="" icon_equipment="" title="" bg="" icon_part="" />
+</root>

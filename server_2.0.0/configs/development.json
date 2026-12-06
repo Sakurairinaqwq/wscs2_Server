@@ -1,0 +1,14 @@
+{
+  "http_addr": "127.0.0.1:30003",
+  "tcp_addr": "127.0.0.1:30004",
+  "tcp_public_addr": "127.0.0.1:30004",
+  "public_url": "http://127.0.0.1:30003",
+  "data_file": "runtime/data/development.db",
+  "rules_file": "server/configs/development-rules.json",
+  "tables_dir": "server/configs/tables",
+  "max_body_bytes": 1048576,
+  "max_concurrent": 512,
+  "session_hours": 168,
+  "legacy_guest": true,
+  "allow_remote_development": false
+}

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" switch="0" hour="0" minute="0" title="" text="" large_icon="" small_icon="" />
+</root>

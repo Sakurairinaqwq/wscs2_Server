@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" version="" channel="" server_id="0" change_name_time="0" level="1" photo="0" car_id="0" car_star="0" car_equipment="" car_color="0" car_tireboss="0" reward="" sex="0" perfect_start_rate="0" overtake_rate="0" create_room_number="0" idle_time="" room_ready_time="" room_cancel_time="" room_leave_time="" host_leave_time="" host_wait_time_2="" host_wait_time_3="" host_wait_time_4="" max_game_time="" score_overtake="" score_collect="" score_coin_distense="" score_coin_distense_add="" score_coin_time="" score_coin_time_add="" />
+</root>

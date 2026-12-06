@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" res="" weight="0" hp="0" rate="0" distance="0" speed="1" quanzhong="0" type="" />
+</root>

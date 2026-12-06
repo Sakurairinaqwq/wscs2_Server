@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row Product_Id="0" Product_Name="" Product_Price="0" Product_Count="0" goodsname="" id="1" first="0" gift_num="0" gift_reward="" iap_code_cmg="" iap_code_telecom="" iap_code_unicom="" iap_code_xiaomi="" gem_id="" baidu_id="" iap_code_baidu_duoku="" yyh_id="" coolpad_id="" />
+</root>

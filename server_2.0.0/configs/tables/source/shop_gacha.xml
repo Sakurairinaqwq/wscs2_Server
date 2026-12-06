@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row name="" icon="" bg="" btn_desc="" desc="" limit_cd="0" limit_daily="0" unit="" price="0" type="0" sort="0" unlock="" upgrade="0" reward="" reward_display="" />
+</root>

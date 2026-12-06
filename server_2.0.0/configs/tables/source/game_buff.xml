@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row combo_duration="0" nitro_start="0" nitro_add_normal="0" nitro_add_drift="0" nitro_cost="" nitro_speed="" nitro_accel="" nitro_crash="" overtake_duration="" overtake_speed="" overtake_accel="" nitro_add_overtake="" coin_race_combo="" booster_accel="0" booster_duration="0" fuel_start_nitro="" fuel_start_accel="" fuel_start_duration="" nitro_item_1="0" nitro_item_2="0" magnet_time="0" shield_time="0" wing_time="0" wing_accel="0" wing_height="0" wing_shield_end_last="0" missile_time="0" machinegun_time="0" machinegun_dps="0" machinegun_range="0" machinegun_sector="0" ghost_time="0" coinbox_add="0" car_hp="0" min_drift_dis="0" min_drift_time="0" undrift_rate="0" drift_rate="0" perfect_drift_dis="0" crash_time="0" crash_time_missile="0" global_g="0" star_rival_cheat="" game_coin_reward="" ai_nitro_limit="0" ai_trans_limit="0" />
+</root>

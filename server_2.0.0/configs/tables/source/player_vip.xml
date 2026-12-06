@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row vip="0" charge_gem="0" charge_rmb="0" right_energy_max="20" right_pvp_grade_mode="0" right_quest_laferrari="0" right_quest_laferrari_2="0" right_quest_refresh="0" right_invest="false" right_pvp_grade_cd="false" right_package_max="50" right_pvp_grade_energy="0" right_stage_time="0" right_stage_quick="0" right_energy_repair="0" right_energy_buy="0" right_c2g_time="0" right_shop_refresh="0" gift_buy_original="0" gift_buy_discount="0" gift_buy_price_num="0" loginbonus_add="0" gift_buy_price_type="" desc_1="" desc_2="" desc_3="" desc_4="" desc_5="" gift_free="" gift_buy="" />
+</root>

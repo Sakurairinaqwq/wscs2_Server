@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="6001" type="0" name="DEV equipment 0" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+  <row id="6002" type="1" name="DEV equipment 1" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+  <row id="6003" type="2" name="DEV equipment 2" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+  <row id="6004" type="3" name="DEV equipment 3" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+  <row id="6005" type="4" name="DEV equipment 4" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+  <row id="6006" type="5" name="DEV equipment 5" icon_res="" icon_bg="" icon_bg_s="" quality="1" star="1" star_max="10" performance="100" reinforce_next="0" parts="" parts_num="" reinforce_price="500" sell_price="0" change_price_type="coin" change_price="0" />
+</root>

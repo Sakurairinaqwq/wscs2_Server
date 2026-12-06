@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" next_grade="0" drop_grade="0" reset_grade="0" grade="0" level="1" star="0" win="false" lose="false" drop="false" battle_cd="0" display_icon="" grade_name="" grade_sub_name="" cd_price_type="" cd_price_num="0" />
+</root>

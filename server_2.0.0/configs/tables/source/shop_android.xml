@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row name="" store_display="0" card_type="" reward="0" unlock_car="0" sort_id="0" icon="" icon_bg="" desc="" unit="" price="0" player_level="0" repeat="0" item_type="0" tip="" />
+</root>

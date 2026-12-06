@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="4001" name="DEV race reward" random="false" direct="true" type="5" key="0" num="300" weight="1" change="0" />
+  <row id="4002" name="DEV race reward" random="false" direct="true" type="5" key="0" num="500" weight="1" change="0" />
+  <row id="4003" name="DEV race reward" random="false" direct="true" type="5" key="0" num="500" weight="1" change="0" />
+  <row id="4011" name="DEV normal race reward" random="false" direct="true" type="5,8" key="0,0" num="300,40" weight="1,1" change="0" />
+  <row id="4012" name="DEV normal race reward" random="false" direct="true" type="5,8" key="0,0" num="500,60" weight="1,1" change="0" />
+  <row id="4013" name="DEV normal race reward" random="false" direct="true" type="5,8" key="0,0" num="500,60" weight="1,1" change="0" />
+</root>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row ui_res="" id="1" btn_yes="" btn_no="" btn_buy="" btn_ok="" btn_option="" text="" popsound="" show="" hide="" />
+</root>

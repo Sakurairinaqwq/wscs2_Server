@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row category="100" chapter="1" chapter_title="DEV 主线第1章" chapter_bg_image="ui_common_grand_bg_01" chapter_camera="-2.494641,-3.44945,1.311187,0,60,35,0,58" main_reward_star="" main_reward_id="" category_title_1="DEV" category_title_2="主线第1章" category_title_3="本地开发" />
+  <row category="101" chapter="1" chapter_title="DEV 支线第1章" chapter_bg_image="" chapter_camera="" main_reward_star="" main_reward_id="" category_title_1="DEV" category_title_2="支线第1章" category_title_3="本地开发" />
+</root>

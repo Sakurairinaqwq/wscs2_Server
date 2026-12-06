@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" quality="0" random_type="0" random_weight="0" limit_time="0" desc="" type="0" data="0" level="1" reward_id="0" function_goto="0" function_goto_data="" reward_desc="" />
+</root>

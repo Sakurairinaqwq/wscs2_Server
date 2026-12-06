@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1" ui="0" group="0" prev="0" type="0" form="" girl_desc="" girl_btn="" begin_end="0" finish_type="0" display_delay="0" />
+</root>

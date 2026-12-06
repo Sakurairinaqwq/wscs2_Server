@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="1001" icon_res="" icon_bg="" icon_bg_s="" quality="1" bp="1" name_backup="golfgti" name="golfgti" sell_price="0" />
+  <row id="1002" icon_res="" icon_bg="" icon_bg_s="" quality="1" bp="1" name_backup="370z" name="370z" sell_price="0" />
+  <row id="1003" icon_res="" icon_bg="" icon_bg_s="" quality="1" bp="1" name_backup="camaro" name="camaro" sell_price="0" />
+  <row id="1004" icon_res="" icon_bg="" icon_bg_s="" quality="1" bp="1" name_backup="r8" name="r8" sell_price="0" />
+</root>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row stage="" id="1" team="0" name="" car="" color_car="0" tireboss="0" weight="0" attack="0" icon="" portrait="" boss_solo_par="" speed="1" particle="false" table="" boss="false" start_distance="0" speed_fix="false" cheat_distance="0" cheat_time="" />
+</root>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row test_daily_reward="0" shop_data="false" rookiepack_shop_id="0" first_charge_gift="0" announcement_url="" loading_ad="false" free_oil_begin="" free_oil_end="" free_oil_reward="0" redeem_switch="false" alipay_share_title="" alipay_share_desc="" alipay_share_icon="" alipay_share_url="" activity_table_cd="60" normal_table_cd="300" notice_cd="300" msg_timeout="25" bg_msg_timeout="25" />
+</root>

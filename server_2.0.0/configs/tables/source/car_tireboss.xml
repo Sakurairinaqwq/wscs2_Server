@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row id="3001" car="1001,1002,1003,1004" unlock="0" unlock_data="0" lock_des="" unit="coin" price="0" mesh="" material="" texture="" icon="" bg="" icon_bg_s="" name="DEV default" quality="1" color="FFFFFFFF" mask="" texture_rolling="" />
+</root>

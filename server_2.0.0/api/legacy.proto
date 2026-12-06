@@ -1,0 +1,1655 @@
+// Recovered from this APK only. See docs/protobuf-schema.md.
+// Field names/numbers, types, cardinality, and required bits come from ELF code.
+syntax = "proto2";
+package cs2server;
+option go_package = "wscs2/api/legacy;legacy";
+
+message AlipayFriend {
+  required string alipay_uid = 1;
+  required string alipay_name = 2;
+  required string alipay_icon = 3;
+  required int32 invite_status = 4;
+  required int32 cash_status = 5;
+}
+
+message ApplyFriend {
+  required int32 apply_id = 1;
+  required Friend friend_obj = 2;
+  required string text = 3;
+  required int32 apply_time = 4;
+}
+
+message BroadCast {
+  required string uid = 1;
+  required string name = 2;
+  required int32 op = 3;
+  required int32 id = 4;
+  required int32 num = 5;
+}
+
+message DataInfo {
+  required string file_name = 1;
+  required string file_md5 = 2;
+  required int32 file_size = 3;
+}
+
+message Equip {
+  required int32 id = 1;
+  required int32 itemid = 2;
+  repeated int32 parts = 3;
+}
+
+message Friend {
+  required string uid = 1;
+  required string name = 2;
+  required int32 icon = 3;
+  required int32 sex = 4;
+  required int32 level = 5;
+  required int32 vip = 6;
+  required int32 like_num = 7;
+  required int32 like_state = 8;
+  required int32 online = 9;
+  required int32 last_online_time = 10;
+  required int32 send_state = 11;
+  required int32 accept_state = 12;
+  optional int32 is_alipay_friend = 13;
+  optional string ali_icon = 14;
+}
+
+message GrowthQuest {
+  required int32 id = 1;
+  required int32 status = 2;
+  required string data = 3;
+  required int32 data2 = 4;
+  required int32 acc = 5;
+}
+
+message Head {
+  required string token = 1;
+  required string cuid = 2;
+  required int32 flowid = 3;
+  required string version = 4;
+  required string channel = 5;
+  required int32 restart = 6;
+  optional string sdk = 7;
+  optional string other_token = 8;
+}
+
+message Int3Obj {
+  required int32 id = 1;
+  required int32 count = 2;
+  required int32 extra = 3;
+}
+
+message IntArr {
+  required int32 id = 1;
+  repeated int32 arr = 2;
+}
+
+message IntObj {
+  required int32 id = 1;
+  required int32 count = 2;
+}
+
+message Mail {
+  required string mailid = 1;
+  required int32 left_day = 2;
+  required string title = 3;
+  required string content = 4;
+  required int32 state = 5;
+  repeated int32 reward = 6;
+  required string icon = 7;
+  required string icon_bg = 8;
+}
+
+message Notice {
+  required int32 id = 1;
+  required int32 flag = 2;
+  optional int32 info = 3;
+}
+
+message Player {
+  required string id = 1;
+  required string version = 2;
+  required string channel = 3;
+  required string name = 4;
+  required int32 icon = 5;
+  required int32 sex = 6;
+  required int32 level = 7;
+  required int32 coin = 8;
+  required int32 gem = 9;
+  required int32 stamina = 10;
+  required int32 cur_car_id = 11;
+  repeated IntObj blue_print = 12;
+  required int32 bag_size = 13;
+  repeated Equip bag_equip = 14;
+  repeated IntObj bag_part = 15;
+  required int32 exp = 16;
+  repeated int32 own_colors = 17;
+  repeated int32 own_tireboss = 18;
+  required string car_license = 19;
+  repeated StrObj bag_ticket = 20;
+  optional int32 stamina_countdown = 21;
+  required int32 guide_step = 22;
+  required int32 gm_open_all_stage = 23;
+  required int32 gm_win_stage = 24;
+  required int32 gm_stage_speed_up = 25;
+  repeated int32 tutorial = 26;
+  required int32 vip = 27;
+  required int32 free_star = 28;
+  required int32 first_car = 29;
+  required int32 online = 30;
+  required int32 last_online_time = 31;
+  required int32 like_num = 32;
+  optional string ali_icon = 33;
+  optional int32 is_change_name = 34;
+  optional int32 is_robot = 35;
+}
+
+message PlayerCar {
+  required int32 car_id = 1;
+  optional string uid = 2;
+  optional int32 cur_paint_id = 3;
+  optional int32 cur_tireboss_id = 4;
+  optional int32 power = 5;
+  optional Equip engine = 6;
+  optional Equip turbo = 7;
+  optional Equip nos = 8;
+  optional Equip gearbox = 9;
+  optional Equip suspension = 10;
+  optional Equip tire = 11;
+  optional int32 level = 12;
+  optional int32 extra_power = 13;
+}
+
+message PlayerStage {
+  required string stage_id = 1;
+  optional string uid = 2;
+  required int32 is_pass = 3;
+  required int32 max_score = 4;
+  required int32 first_reward = 5;
+  required int32 pve_num_per_day = 6;
+  required int32 chapter_reward_flag = 7;
+  required int32 extra_num = 8;
+  required int32 buy_num = 9;
+  required int32 pass_time = 10;
+}
+
+message PvpRank {
+  required string uid = 1;
+  required int32 grade = 2;
+  required int32 win_num = 3;
+  required float win_rate = 4;
+  required int32 like = 5;
+  required int32 state = 6;
+  required string name = 7;
+  required int32 level = 8;
+  required int32 vip = 9;
+  required int32 icon = 10;
+  required int32 car = 11;
+  required int32 color = 12;
+  required int32 tireboss = 13;
+  optional string ali_icon = 14;
+}
+
+message Quest {
+  required int32 id = 1;
+  required int32 status = 2;
+  required int32 countdown = 3;
+  required int32 value = 4;
+  optional string extra = 5;
+}
+
+message RaceInfo {
+  required int32 drive_distance = 1;
+  required int32 drift_distance = 2;
+  required int32 nos_time = 3;
+  required int32 blue_nos = 4;
+  required int32 purple_nos = 5;
+  required int32 overtake_num = 6;
+}
+
+message RandomShopItem {
+  required int32 shop_item_id = 1;
+  required int32 buy_num = 2;
+  optional int32 countdown = 3;
+}
+
+message Rank {
+  required string uid = 1;
+  required int32 power = 2;
+  required int32 like = 3;
+  required int32 state = 4;
+  required string name = 5;
+  required int32 level = 6;
+  required int32 vip = 7;
+  required int32 icon = 8;
+  required int32 car = 9;
+  required int32 car_level = 10;
+  required int32 car_power = 11;
+  required int32 color = 12;
+  required int32 tireboss = 13;
+  optional string ali_icon = 14;
+}
+
+message Reward {
+  required int32 reward_type = 1;
+  required int32 reward_key = 2;
+  required int32 reward_num = 3;
+}
+
+message Robot {
+  required string uid = 1;
+  required string name = 2;
+  required int32 icon = 3;
+  required int32 car_id = 4;
+  required int32 car_level = 5;
+  required int32 car_power = 6;
+  required int32 car_color = 7;
+  required int32 car_tireboss = 8;
+  required int32 grade = 9;
+  required int32 total_num = 10;
+  required int32 win_num = 11;
+  required float win_rate = 12;
+  required int32 vip = 13;
+  required int32 star = 14;
+  required int32 rank = 15;
+  required int32 car_real_power = 16;
+  optional string ali_icon = 17;
+}
+
+message ShopItem {
+  required int32 shop_item_id = 1;
+  required int32 buy_num = 2;
+  required int32 status = 3;
+}
+
+message StrObj {
+  required string type = 1;
+  required int32 count = 2;
+}
+
+message Tail {
+  required int64 time = 1;
+  required int32 flowid = 2;
+}
+
+message TitleRank {
+  required string uid = 1;
+  required int32 title = 2;
+  required int32 title_exp = 3;
+  required int32 day_exp = 4;
+  required int32 week_exp = 5;
+  required int32 like = 6;
+  required int32 state = 7;
+  required string name = 8;
+  required int32 level = 9;
+  required int32 vip = 10;
+  required int32 icon = 11;
+  required int32 car = 12;
+  required int32 color = 13;
+  required int32 tireboss = 14;
+  optional string ali_icon = 15;
+}
+
+message UserInfo {
+  required Player player = 1;
+  repeated PlayerCar player_car = 2;
+  repeated PlayerStage player_stage = 3;
+}
+
+message c2s_accept_friend {
+  required Head head = 1;
+  repeated int32 list = 2;
+}
+
+message c2s_accept_stamina {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_active_cdkey {
+  required Head head = 1;
+  required string code = 2;
+}
+
+message c2s_active_event_gacha {
+  required Head head = 1;
+  required int32 blueprint = 2;
+}
+
+message c2s_active_gem_gacha {
+  required Head head = 1;
+  required int32 blueprint = 2;
+}
+
+message c2s_active_invest {
+  required Head head = 1;
+}
+
+message c2s_active_invite_code {
+  required Head head = 1;
+  required string invite_code = 2;
+}
+
+message c2s_add_friend {
+  required Head head = 1;
+  required string target_uid = 2;
+  required string text = 3;
+}
+
+message c2s_alipay_login {
+  required Head head = 1;
+  required string alipay_uid = 2;
+  required string uuid = 3;
+}
+
+message c2s_all_like {
+  required Head head = 1;
+}
+
+message c2s_android_buy_item {
+  required Head head = 1;
+  required int32 shop_type = 2;
+  required int32 shop_item_id = 3;
+  required string android_iap_sdk_name = 4;
+  optional string user_id = 5;
+  optional string order_id = 6;
+  optional string product_code = 7;
+  optional int32 wait = 8;
+}
+
+message c2s_auto_bag_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_auto_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_buy_car {
+  required Head head = 1;
+  required int32 car_id = 2;
+  required int32 type = 3;
+}
+
+message c2s_buy_fast_stage_num {
+  required Head head = 1;
+  required int32 num = 2;
+}
+
+message c2s_buy_item {
+  required Head head = 1;
+  required int32 shop_type = 2;
+  required int32 shop_item_id = 3;
+  required int32 num = 4;
+}
+
+message c2s_buy_level_gift {
+  required Head head = 1;
+  required int32 level = 2;
+}
+
+message c2s_buy_pvp_energy {
+  required Head head = 1;
+  required int32 num = 2;
+}
+
+message c2s_buy_pvp_item {
+  required Head head = 1;
+  required int32 shop_item_id = 2;
+}
+
+message c2s_buy_stage_num {
+  required Head head = 1;
+  required string stage_id = 2;
+  required int32 num = 3;
+}
+
+message c2s_buy_stamina {
+  required Head head = 1;
+  required int32 flag = 2;
+}
+
+message c2s_change_clothes {
+  required Head head = 1;
+  required int32 head_id = 2;
+  required int32 body_id = 3;
+}
+
+message c2s_change_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+  required int32 itemid = 3;
+  required int32 pos = 4;
+}
+
+message c2s_change_icon {
+  required Head head = 1;
+  required int32 icon = 2;
+}
+
+message c2s_change_name {
+  required Head head = 1;
+  required string name = 2;
+}
+
+message c2s_change_tireboss {
+  required Head head = 1;
+  required PlayerCar car = 2;
+}
+
+message c2s_check_diff_day {
+  required Head head = 1;
+}
+
+message c2s_check_like {
+  required Head head = 1;
+}
+
+message c2s_delete_friend {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_deny_friend {
+  required Head head = 1;
+  repeated int32 list = 2;
+}
+
+message c2s_do_coin_exchange {
+  required Head head = 1;
+}
+
+message c2s_expand_bag {
+  required Head head = 1;
+}
+
+message c2s_feedback {
+  required Head head = 1;
+  required string player_guid = 2;
+  required string title = 3;
+  required string content = 4;
+}
+
+message c2s_finish_game {
+  required Head head = 1;
+  required string stage_id = 2;
+  required int32 game_id = 3;
+  required int32 is_pass = 4;
+  required int32 score = 5;
+  required RaceInfo info = 6;
+  required int32 coin = 7;
+  required int32 pass_time = 8;
+  optional int32 is_fast = 9;
+}
+
+message c2s_finish_pvp {
+  required Head head = 1;
+  required int32 game_id = 2;
+  required string enemy_uid = 3;
+  required int32 pvp_type = 4;
+  required int32 result = 5;
+  required int32 coin = 6;
+}
+
+message c2s_finish_pvp_for_24 {
+  required Head head = 1;
+  required int32 game_id = 2;
+  required string enemy_uid = 3;
+  required int32 result = 4;
+}
+
+message c2s_finish_street {
+  required Head head = 1;
+  required int32 game_id = 2;
+  required string enemy_uid = 3;
+  required int32 result = 4;
+  required int32 coin = 5;
+}
+
+message c2s_flush_field {
+  required Head head = 1;
+  required string table_name = 2;
+  required string field_name = 3;
+  required int32 field_type = 4;
+}
+
+message c2s_free_upgrade_car {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_fulfil_anysdk_order_items {
+  required Head head = 1;
+  required string order_id = 2;
+  optional int32 wait = 3;
+}
+
+message c2s_get_activity_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+  required int32 is_multi = 3;
+}
+
+message c2s_get_all_mail_reward {
+  required Head head = 1;
+}
+
+message c2s_get_apply_list {
+  required Head head = 1;
+}
+
+message c2s_get_auto_bag_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_get_auto_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_get_blueprint_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+}
+
+message c2s_get_broadcast {
+  required Head head = 1;
+}
+
+message c2s_get_car_collect_reward {
+  required Head head = 1;
+  required int32 collect_id = 2;
+}
+
+message c2s_get_car_own_info {
+  required Head head = 1;
+}
+
+message c2s_get_chapter_info {
+  required Head head = 1;
+}
+
+message c2s_get_chapter_reward {
+  required Head head = 1;
+  required int32 chapter = 2;
+  required int32 star = 3;
+}
+
+message c2s_get_charge_return {
+  required Head head = 1;
+  required int32 num = 2;
+}
+
+message c2s_get_data {
+  required Head head = 1;
+  repeated DataInfo list = 2;
+}
+
+message c2s_get_data_update_flag {
+  required Head head = 1;
+  required string md5 = 2;
+}
+
+message c2s_get_event_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+}
+
+message c2s_get_fast_stage_info {
+  required Head head = 1;
+}
+
+message c2s_get_friend_list {
+  required Head head = 1;
+}
+
+message c2s_get_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+}
+
+message c2s_get_gem_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+}
+
+message c2s_get_growth_quest_reward {
+  required Head head = 1;
+  required int32 quest_id = 2;
+}
+
+message c2s_get_huawei_sign {
+  required Head head = 1;
+}
+
+message c2s_get_invest_reward {
+  required Head head = 1;
+  required int32 level = 2;
+}
+
+message c2s_get_level_gift {
+  required Head head = 1;
+  required int32 level = 2;
+}
+
+message c2s_get_lucky_box {
+  required Head head = 1;
+}
+
+message c2s_get_mail {
+  required Head head = 1;
+}
+
+message c2s_get_mail_reward {
+  required Head head = 1;
+  required string mailid = 2;
+}
+
+message c2s_get_my_rank {
+  required Head head = 1;
+  required int32 rank_type = 2;
+}
+
+message c2s_get_part_gacha {
+  required Head head = 1;
+  required int32 gacha_id = 2;
+}
+
+message c2s_get_pvp_rank_list {
+  required Head head = 1;
+  required int32 limit_num = 2;
+  required int32 skip_num = 3;
+}
+
+message c2s_get_quest_reward {
+  required Head head = 1;
+  required int32 quest_id = 2;
+}
+
+message c2s_get_rank_detail {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_get_rank_detail_for_24 {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_get_rank_list {
+  required Head head = 1;
+  required int32 rank_type = 2;
+  required int32 limit_num = 3;
+  required int32 skip_num = 4;
+}
+
+message c2s_get_rank_list_for_24 {
+  required Head head = 1;
+  required int32 limit_num = 2;
+  required int32 skip_num = 3;
+  repeated PlayerCar car_list = 4;
+  required int32 total_power = 5;
+  required string name = 6;
+  required int32 level = 7;
+  required int32 vip = 8;
+  required int32 icon = 9;
+}
+
+message c2s_get_resource_info {
+  required Head head = 1;
+}
+
+message c2s_get_reward {
+  required Head head = 1;
+  repeated int32 rewards = 2;
+  required string room_id = 3;
+}
+
+message c2s_get_robot_list {
+  required Head head = 1;
+}
+
+message c2s_get_room_server {
+  required Head head = 1;
+}
+
+message c2s_get_sign_reward {
+  required Head head = 1;
+}
+
+message c2s_get_stage {
+  required Head head = 1;
+}
+
+message c2s_get_stamina {
+  required Head head = 1;
+}
+
+message c2s_get_table {
+  required Head head = 1;
+  required string table_name = 2;
+  required string md5 = 3;
+}
+
+message c2s_get_test_reward {
+  required Head head = 1;
+}
+
+message c2s_get_time {
+  required Head head = 1;
+}
+
+message c2s_get_title_info {
+  required Head head = 1;
+}
+
+message c2s_get_title_rank_list {
+  required Head head = 1;
+  required int32 rank_type = 2;
+  required int32 limit_num = 3;
+  required int32 skip_num = 4;
+}
+
+message c2s_get_user_info {
+  required Head head = 1;
+}
+
+message c2s_get_vip_exp {
+  required Head head = 1;
+}
+
+message c2s_get_vip_gift {
+  required Head head = 1;
+  required int32 free = 2;
+  required int32 vip = 3;
+}
+
+message c2s_get_vip_sign_reward {
+  required Head head = 1;
+}
+
+message c2s_gm {
+  required Head head = 1;
+  required int32 type = 2;
+  optional int32 count = 3;
+  optional int32 extra = 4;
+}
+
+message c2s_init_blueprint_gacha {
+  required Head head = 1;
+}
+
+message c2s_init_car_collect {
+  required Head head = 1;
+}
+
+message c2s_init_charge_return {
+  required Head head = 1;
+}
+
+message c2s_init_coin_exchange {
+  required Head head = 1;
+}
+
+message c2s_init_event_gacha {
+  required Head head = 1;
+}
+
+message c2s_init_gacha {
+  required Head head = 1;
+}
+
+message c2s_init_gem_gacha {
+  required Head head = 1;
+}
+
+message c2s_init_growth_quest {
+  required Head head = 1;
+}
+
+message c2s_init_invest {
+  required Head head = 1;
+}
+
+message c2s_init_level_gift {
+  required Head head = 1;
+}
+
+message c2s_init_lucky_box {
+  required Head head = 1;
+}
+
+message c2s_init_normal_shop {
+  required Head head = 1;
+}
+
+message c2s_init_part_gacha {
+  required Head head = 1;
+}
+
+message c2s_init_pvp {
+  required Head head = 1;
+}
+
+message c2s_init_pvp_for_24 {
+  required Head head = 1;
+  required string name = 2;
+  required int32 icon = 3;
+  required int32 level = 4;
+  required int32 vip = 5;
+  required int32 car_id = 6;
+  required int32 car_color = 7;
+  required int32 car_tireboss = 8;
+  required int32 car_power = 9;
+  required int32 limit_num = 10;
+  required int32 skip_num = 11;
+}
+
+message c2s_init_pvp_shop {
+  required Head head = 1;
+}
+
+message c2s_init_quest {
+  required Head head = 1;
+}
+
+message c2s_init_random_shop {
+  required Head head = 1;
+}
+
+message c2s_init_shop {
+  required Head head = 1;
+  required int32 shop_type = 2;
+}
+
+message c2s_init_sign {
+  required Head head = 1;
+}
+
+message c2s_init_vip_gift {
+  required Head head = 1;
+}
+
+message c2s_inlay_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+  required int32 equip_id = 3;
+  repeated int32 part = 4;
+}
+
+message c2s_like {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_like_other {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_login {
+  required Head head = 1;
+  required string name = 2;
+  required int32 icon = 3;
+  optional int32 is_robot = 4;
+}
+
+message c2s_notifier {
+  required Head head = 1;
+  repeated int32 list = 2;
+}
+
+message c2s_print_car {
+  required Head head = 1;
+  required PlayerCar car = 2;
+}
+
+message c2s_random_name {
+  required Head head = 1;
+  required int32 sex = 2;
+}
+
+message c2s_read_mail {
+  required Head head = 1;
+  required string mailid = 2;
+}
+
+message c2s_recommend_friend {
+  required Head head = 1;
+}
+
+message c2s_recommend_online {
+  required Head head = 1;
+}
+
+message c2s_refresh_pvp_shop {
+  required Head head = 1;
+}
+
+message c2s_refresh_shop {
+  required Head head = 1;
+}
+
+message c2s_remove_pvp_cd {
+  required Head head = 1;
+}
+
+message c2s_robot_reset {
+  required Head head = 1;
+  required string name = 2;
+  required int32 level = 3;
+  required int32 icon = 4;
+  repeated int32 reward = 5;
+}
+
+message c2s_search_friend {
+  required Head head = 1;
+  required string info = 2;
+}
+
+message c2s_select_car {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_sell_group_item {
+  required Head head = 1;
+  repeated IntObj item_list = 2;
+}
+
+message c2s_sell_item {
+  required Head head = 1;
+  required int32 item_type = 2;
+  required int32 item_id = 3;
+  optional int32 num = 4;
+}
+
+message c2s_send_stamina {
+  required Head head = 1;
+  required string target_uid = 2;
+}
+
+message c2s_set_guide_step {
+  required Head head = 1;
+  required int32 step = 2;
+}
+
+message c2s_set_tutorial {
+  required Head head = 1;
+  required int32 tid = 2;
+}
+
+message c2s_share_game {
+  required Head head = 1;
+}
+
+message c2s_sign_up {
+  required Head head = 1;
+  required string name = 2;
+  required int32 icon = 3;
+  required int32 sex = 4;
+}
+
+message c2s_stage_turn_over {
+  required Head head = 1;
+  required string stage_id = 2;
+  required int32 game_id = 3;
+  required int32 turn_num = 4;
+}
+
+message c2s_start_game {
+  required Head head = 1;
+  required string stage_id = 2;
+  optional int32 is_fast = 3;
+}
+
+message c2s_start_pvp {
+  required Head head = 1;
+  required int32 pvp_type = 2;
+}
+
+message c2s_start_pvp_for_24 {
+  required Head head = 1;
+}
+
+message c2s_start_street {
+  required Head head = 1;
+  required string stage_id = 2;
+}
+
+message c2s_unlock_blueprint_gacha {
+  required Head head = 1;
+}
+
+message c2s_unlock_part_gacha {
+  required Head head = 1;
+}
+
+message c2s_upgrade_car {
+  required Head head = 1;
+  required int32 car_id = 2;
+}
+
+message c2s_upgrade_equip {
+  required Head head = 1;
+  required int32 car_id = 2;
+  required int32 equip_id = 3;
+}
+
+message c2s_verify_anysdk_order {
+  required Head head = 1;
+  required string order_id = 2;
+  required int32 wait = 3;
+  required int32 shop_type = 4;
+  required int32 shop_item_id = 5;
+}
+
+message c2s_verify_apple_order {
+  required Head head = 1;
+  required int32 shop_type = 2;
+  required int32 shop_item_id = 3;
+  required string receipt = 4;
+}
+
+message s2c_active_event_gacha {
+  required Tail tail = 1;
+  required int32 is_active = 2;
+  required Player player = 3;
+}
+
+message s2c_active_gem_gacha {
+  required Tail tail = 1;
+  required int32 is_active = 2;
+  required Player player = 3;
+}
+
+message s2c_buy_fast_stage_num {
+  required Tail tail = 1;
+  required int32 fast_stage_num = 2;
+  required int32 fast_stage_buy_num = 3;
+  required Player player = 4;
+}
+
+message s2c_buy_item {
+  required Tail tail = 1;
+  required int32 shop_item_id = 2;
+  required int32 shop_type = 3;
+  required Player player = 4;
+  repeated PlayerCar car = 5;
+  optional string order_id = 6;
+}
+
+message s2c_buy_pvp_energy {
+  required Tail tail = 1;
+  required int32 pvp_energy = 2;
+  required int32 pvp_energy_buy_num = 3;
+  required Player player = 4;
+}
+
+message s2c_buy_pvp_item {
+  required Tail tail = 1;
+  required int32 shop_item_id = 2;
+  required Player player = 3;
+}
+
+message s2c_car_info {
+  required Tail tail = 1;
+  repeated PlayerCar car_info = 2;
+  required Player player = 3;
+}
+
+message s2c_cdkey_info {
+  required Tail tail = 1;
+  repeated PlayerCar car = 2;
+  required Player player = 3;
+  required int32 key_type = 4;
+  required int32 key_id = 5;
+  required int32 key_num = 6;
+}
+
+message s2c_cdkey_info_for_24 {
+  required Tail tail = 1;
+  required int32 key_type = 2;
+  required int32 key_id = 3;
+  required int32 key_num = 4;
+}
+
+message s2c_check_like {
+  required Tail tail = 1;
+  required int32 flag = 2;
+  required int32 total_like = 3;
+  required int32 last_like = 4;
+  repeated string like3_name = 5;
+  repeated int32 like3_icon = 6;
+}
+
+message s2c_error_code {
+  required Tail tail = 1;
+  required int32 code = 2;
+}
+
+message s2c_feedback {
+  required Tail tail = 1;
+  required int32 result = 2;
+}
+
+message s2c_finish_game {
+  required Tail tail = 1;
+  required Player player = 2;
+  required PlayerStage stage = 3;
+  required int32 has_street_battle = 4;
+}
+
+message s2c_finish_pvp {
+  required Tail tail = 1;
+  required int32 cd_time = 2;
+  required int32 total_num = 3;
+  required int32 win_num = 4;
+  required float win_rate = 5;
+  required int32 grade_history = 6;
+  required int32 grade = 7;
+  required int32 star = 8;
+  required Player player = 9;
+}
+
+message s2c_friend_list {
+  required Tail tail = 1;
+  repeated Friend list = 2;
+}
+
+message s2c_gacha_info {
+  required Tail tail = 1;
+  required int32 gacha_coin_free_id = 2;
+  required int32 gacha_coin_id = 3;
+  required int32 gacha_gem_free_id = 4;
+  required int32 gacha_gem_id = 5;
+  required int32 gacha_coin_countdown = 6;
+  required int32 gacha_gem_countdown = 7;
+  required int32 gacha_coin_free_times = 8;
+  required int32 gacha_gem_free_times = 9;
+  required int32 activity_gacha_id = 10;
+  required int32 is_first_time = 11;
+}
+
+message s2c_get_apply_list {
+  required Tail tail = 1;
+  repeated ApplyFriend list = 2;
+}
+
+message s2c_get_auto_bag_equip {
+  required Tail tail = 1;
+  required string money_type = 2;
+  required int32 money_num = 3;
+  required int32 car_id = 4;
+  optional Equip engine = 5;
+  optional Equip turbo = 6;
+  optional Equip nos = 7;
+  optional Equip gearbox = 8;
+  optional Equip suspension = 9;
+  optional Equip tire = 10;
+}
+
+message s2c_get_auto_equip {
+  required Tail tail = 1;
+  required string money_type = 2;
+  required int32 money_num = 3;
+  required int32 car_id = 4;
+  optional Equip engine = 5;
+  optional Equip turbo = 6;
+  optional Equip nos = 7;
+  optional Equip gearbox = 8;
+  optional Equip suspension = 9;
+  optional Equip tire = 10;
+}
+
+message s2c_get_blueprint_gacha {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated Reward reward = 3;
+}
+
+message s2c_get_broadcast {
+  required Tail tail = 1;
+  repeated BroadCast list = 2;
+}
+
+message s2c_get_car_collect_reward {
+  required Tail tail = 1;
+  repeated PlayerCar car_info = 2;
+  required Player player = 3;
+  optional int32 row_reward = 4;
+  optional int32 column_reward = 5;
+}
+
+message s2c_get_car_own_info {
+  required Tail tail = 1;
+  required int32 total_num = 2;
+  repeated IntObj own_num_list = 3;
+}
+
+message s2c_get_chapter_info {
+  required Tail tail = 1;
+  repeated IntArr chapter_info = 2;
+}
+
+message s2c_get_data {
+  required Tail tail = 1;
+  repeated DataInfo result = 2;
+}
+
+message s2c_get_data_update_flag {
+  required Tail tail = 1;
+  required int32 result = 2;
+}
+
+message s2c_get_event_gacha {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated Reward reward = 3;
+}
+
+message s2c_get_fast_stage_info {
+  required Tail tail = 1;
+  required int32 fast_stage_num = 2;
+  required int32 fast_stage_buy_num = 3;
+}
+
+message s2c_get_gacha {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated Reward reward = 3;
+}
+
+message s2c_get_gem_gacha {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated Reward reward = 3;
+}
+
+message s2c_get_huawei_sign {
+  required Tail tail = 1;
+  required string sign1 = 2;
+  required string sign2 = 3;
+}
+
+message s2c_get_mail_reward {
+  required Tail tail = 1;
+  repeated Mail mail = 2;
+  required Player player = 3;
+}
+
+message s2c_get_my_rank {
+  required Tail tail = 1;
+  required int32 my_rank = 2;
+}
+
+message s2c_get_part_gacha {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated Reward reward = 3;
+}
+
+message s2c_get_resource_info {
+  required Tail tail = 1;
+  required string info = 2;
+  required string url = 3;
+  required int32 size = 4;
+}
+
+message s2c_get_robot_list {
+  required Tail tail = 1;
+  repeated string list = 2;
+}
+
+message s2c_get_room_server {
+  required Tail tail = 1;
+  required string chat = 2;
+  required string lobby = 3;
+  required string battle = 4;
+}
+
+message s2c_get_table {
+  required Tail tail = 1;
+  required string md5 = 2;
+  required string activity_table_info = 3;
+  required bytes table_info = 4;
+}
+
+message s2c_get_time {
+  required Tail tail = 1;
+  required int64 now_time = 2;
+  required string now_date = 3;
+  required int32 now_week = 4;
+  required int64 tomorrow_time = 5;
+  optional int32 season_type = 6;
+}
+
+message s2c_get_title_info {
+  required Tail tail = 1;
+  required int32 title = 2;
+  required int32 title_exp = 3;
+  required int32 day_exp = 4;
+  required int32 week_exp = 5;
+}
+
+message s2c_get_title_rank_list {
+  required Tail tail = 1;
+  repeated TitleRank rank = 2;
+  required int32 my_rank = 3;
+  required int32 title = 4;
+  required int32 title_exp = 5;
+  required int32 day_exp = 6;
+  required int32 week_exp = 7;
+  required int32 total_num = 8;
+}
+
+message s2c_guide_step {
+  required Tail tail = 1;
+  required int32 step = 2;
+}
+
+message s2c_init_blueprint_gacha {
+  required Tail tail = 1;
+  required int32 single_id = 2;
+  required int32 multi_id = 3;
+  required int32 single_countdown = 4;
+  required int32 single_free_times = 5;
+  required int32 blueprint_level = 6;
+  required int32 need_quality_num = 7;
+}
+
+message s2c_init_car_collect {
+  required Tail tail = 1;
+  repeated IntObj list = 2;
+  repeated Int3Obj row_list = 3;
+  repeated Int3Obj column_list = 4;
+}
+
+message s2c_init_charge_return {
+  required Tail tail = 1;
+  repeated Int3Obj list = 2;
+  required int32 charge_day = 3;
+  required int32 charge_money = 4;
+}
+
+message s2c_init_coin_exchange {
+  required Tail tail = 1;
+  required int32 cur_num = 2;
+}
+
+message s2c_init_event_gacha {
+  required Tail tail = 1;
+  required int32 single_id = 2;
+  required int32 multi_id = 3;
+  required int32 is_active = 4;
+}
+
+message s2c_init_gem_gacha {
+  required Tail tail = 1;
+  required int32 single_id = 2;
+  required int32 multi_id = 3;
+  required int32 single_countdown = 4;
+  required int32 single_free_times = 5;
+  required int32 is_active = 6;
+}
+
+message s2c_init_growth_quest {
+  required Tail tail = 1;
+  repeated GrowthQuest undo_quest = 2;
+  repeated int32 do_quest = 3;
+}
+
+message s2c_init_invest {
+  required Tail tail = 1;
+  repeated IntObj list = 2;
+  required int32 active = 3;
+}
+
+message s2c_init_level_gift {
+  required Tail tail = 1;
+  repeated IntObj list = 2;
+  repeated IntObj buy_list = 3;
+}
+
+message s2c_init_lucky_box {
+  required Tail tail = 1;
+  required int32 cur_lucky_box = 2;
+  repeated int32 lucky_box_reward_list = 3;
+}
+
+message s2c_init_normal_shop {
+  required Tail tail = 1;
+  repeated ShopItem normal_item_info = 2;
+  repeated ShopItem charge_item_info = 3;
+}
+
+message s2c_init_part_gacha {
+  required Tail tail = 1;
+  required int32 single_id = 2;
+  required int32 multi_id = 3;
+  required int32 part_level = 4;
+}
+
+message s2c_init_pvp {
+  required Tail tail = 1;
+  required int32 cd_time = 2;
+  required int32 pvp_energy = 3;
+  required int32 pvp_energy_buy_num = 4;
+  required int32 total_num = 5;
+  required int32 win_num = 6;
+  required float win_rate = 7;
+  required int32 grade_history = 8;
+  required int32 grade = 9;
+  required int32 star = 10;
+  required int32 season_countdown = 11;
+  required Player player = 12;
+  optional int32 season_type = 13;
+}
+
+message s2c_init_pvp_for_24 {
+  required Tail tail = 1;
+  required int32 total_num = 2;
+  required int32 win_num = 3;
+  required float win_rate = 4;
+  required int32 grade_history = 5;
+  required int32 grade = 6;
+  required int32 star = 7;
+  required int32 season_countdown = 8;
+  required int32 my_pvp_rank = 9;
+  repeated PvpRank rank_list = 10;
+}
+
+message s2c_init_random_shop {
+  required Tail tail = 1;
+  repeated RandomShopItem random_item_info = 2;
+  required int32 refresh_time = 3;
+  required int32 refresh_num = 4;
+}
+
+message s2c_init_vip_gift {
+  required Tail tail = 1;
+  repeated IntObj list = 2;
+  repeated IntObj buy_list = 3;
+  required int32 vip_exp = 4;
+  required int32 has_get_vip_exp = 5;
+}
+
+message s2c_login_info {
+  required Tail tail = 1;
+  required int32 restart_id = 2;
+  required string token = 3;
+  required int32 is_new = 4;
+}
+
+message s2c_mail_list {
+  required Tail tail = 1;
+  repeated Mail mail = 2;
+}
+
+message s2c_notifier {
+  required Tail tail = 1;
+  repeated Notice notice = 2;
+}
+
+message s2c_player_info {
+  required Tail tail = 1;
+  required Player player = 2;
+}
+
+message s2c_pvp_rank_list {
+  required Tail tail = 1;
+  repeated PvpRank rank = 2;
+  required int32 my_pvp_rank = 3;
+  required int32 my_like_num = 4;
+  required int32 my_power = 5;
+  required int32 total_num = 6;
+}
+
+message s2c_pvp_shop_info {
+  required Tail tail = 1;
+  repeated RandomShopItem random_item_info = 2;
+  required int32 refresh_time = 3;
+  required int32 refresh_num = 4;
+}
+
+message s2c_quest_info {
+  required Tail tail = 1;
+  repeated Quest undo_quest = 2;
+  repeated Quest do_quest = 3;
+  required int32 countdown = 4;
+}
+
+message s2c_random_name {
+  required Tail tail = 1;
+  required string name = 2;
+}
+
+message s2c_rank_detail {
+  required Tail tail = 1;
+  repeated PlayerCar cars = 2;
+  required int32 title = 3;
+  required int32 title_exp = 4;
+  required int32 grade = 5;
+}
+
+message s2c_rank_detail_for_24 {
+  required Tail tail = 1;
+  repeated PlayerCar cars = 2;
+}
+
+message s2c_rank_list {
+  required Tail tail = 1;
+  repeated Rank rank = 2;
+  required int32 my_power_rank = 3;
+  required int32 my_like_rank = 4;
+  required int32 my_like_num = 5;
+  required int32 my_power = 6;
+  required int32 total_num = 7;
+}
+
+message s2c_rank_list_for_24 {
+  required Tail tail = 1;
+  repeated Rank rank = 2;
+  required int32 my_power_rank = 3;
+  required int32 my_power = 4;
+  required int32 total_num = 5;
+}
+
+message s2c_refresh_pvp_shop {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated RandomShopItem random_item_info = 3;
+  required int32 refresh_time = 4;
+  required int32 refresh_num = 5;
+}
+
+message s2c_refresh_shop {
+  required Tail tail = 1;
+  required Player player = 2;
+  repeated RandomShopItem random_item_info = 3;
+  required int32 refresh_time = 4;
+  required int32 refresh_num = 5;
+}
+
+message s2c_search_list {
+  required Tail tail = 1;
+  repeated Friend list = 2;
+  repeated Friend friend_list = 3;
+}
+
+message s2c_share_game {
+  required Tail tail = 1;
+  required string invite_code = 2;
+}
+
+message s2c_shop_info {
+  required Tail tail = 1;
+  repeated RandomShopItem random_item_info = 2;
+  repeated ShopItem normal_item_info = 3;
+  repeated ShopItem charge_item_info = 4;
+  required int32 refresh_time = 5;
+  required int32 refresh_num = 6;
+}
+
+message s2c_sign_info {
+  required Tail tail = 1;
+  required int32 sign_flag = 2;
+  required int32 vip_sign_flag = 3;
+  required int32 login_num = 4;
+  required int32 vip_login_num = 5;
+}
+
+message s2c_stage_info {
+  required Tail tail = 1;
+  repeated PlayerStage stage = 2;
+}
+
+message s2c_start_game {
+  required Tail tail = 1;
+  required Player player = 2;
+  required int32 game_id = 3;
+  repeated Reward turn_reward = 4;
+}
+
+message s2c_start_pvp {
+  required Tail tail = 1;
+  required int32 pvp_energy = 2;
+  required Robot enemy = 3;
+  required int32 game_id = 4;
+  required int32 my_rank = 5;
+}
+
+message s2c_start_pvp_for_24 {
+  required Tail tail = 1;
+  required Robot enemy = 2;
+  required int32 game_id = 3;
+  required int32 my_rank = 4;
+}
+
+message s2c_start_street {
+  required Tail tail = 1;
+  required int32 enemy_rank = 2;
+  required Robot enemy = 3;
+  required int32 game_id = 4;
+  required int32 reward = 5;
+}
+
+message s2c_unlock_blueprint_gacha {
+  required Tail tail = 1;
+  required int32 blueprint_level = 2;
+}
+
+message s2c_unlock_part_gacha {
+  required Tail tail = 1;
+  required int32 part_level = 2;
+}
+
+message s2c_user_info {
+  required Tail tail = 1;
+  required UserInfo user_info = 2;
+}

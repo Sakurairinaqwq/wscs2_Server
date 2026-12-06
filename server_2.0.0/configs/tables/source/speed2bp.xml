@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- DEVELOPMENT ONLY: IDs and economy values are locally defined, not original production data. -->
+  <row speed="0" bp="0" />
+  <row speed="100" bp="300" />
+  <row speed="200" bp="600" />
+  <row speed="300" bp="900" />
+  <row speed="400" bp="1200" />
+  <row speed="500" bp="1500" />
+</root>
